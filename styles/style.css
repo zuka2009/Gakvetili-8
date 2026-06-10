@@ -32,7 +32,7 @@ main p::before{
     background-color: #0000ff;
     border-radius: 50%;
     position: absolute;
-    top: 20px;
+    top: 18px;
     left: 0;
 }
 main p::after{
